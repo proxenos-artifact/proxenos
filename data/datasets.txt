@@ -1,0 +1,24 @@
+# The paper's six datasets (Table 2), and DINO-10M for the prefix errors of Figure 7(b).
+#
+# name         the dataset name the scripts take (scripts/lib/_params.sh, results/)
+# type, dim    element type and dimensions of the base and query vectors
+# base         base vectors used (a prefix of the published base where it is larger)
+# queries      the published query set; searches use its first 10,000 (top-10) or 5,000
+#              (top-100), the prefix replay its first 1,000
+# record       bytes per point that a refinement reads (extended code + factors, 8 bits/dim)
+# nlist        IVF clusters
+# download     the script that fetches it; its header gives the follow-up commands
+# source       where the files come from, and their license where it is published
+#
+# scripts/datasets.sh downloads them and places the files under $DATA_ROOT/<name>/ with
+# scripts/data/link_dataset.sh. This directory holds only this list; links or files put here are
+# ignored by Git.
+
+name        type     dim   base           queries                          record  nlist   download                    source
+bigann100M  uint8    128   100M of 1B     10,000 public                    120 B   16,384  scripts/data/download_bigann.sh  BIGANN (SIFT1B), big-ann-benchmarks, https://dl.fbaipublicfiles.com/billion-scale-ann-benchmarks
+bigann1B    uint8    128   1B             10,000 public                    120 B   65,536  scripts/data/download_bigann.sh  BIGANN (SIFT1B), big-ann-benchmarks, https://dl.fbaipublicfiles.com/billion-scale-ann-benchmarks
+deep100M    float    96    100M of 1B     10,000 public                    92 B    16,384  scripts/data/download_deep.sh    Yandex DEEP-1B, big-ann-benchmarks, CC BY 4.0
+spacev100M  int8     100   100M of 1B     29,316 public                    120 B   16,384  scripts/data/download_spacev.sh  Microsoft SPACEV-1B, big-ann-benchmarks, O-UDA
+dino100M    uint8    1024  100M of 10B    100,000                          904 B   16,384  scripts/data/download_dino.sh    DINO-10B (DINOv3 ViT-L/16 features of YFCC100M), big-ann-benchmarks, CC BY-NC 4.0
+dino10M     uint8    1024  10M of 10B     100,000                          904 B   4,096   scripts/data/download_dino.sh    DINO-10B (DINOv3 ViT-L/16 features of YFCC100M), big-ann-benchmarks, CC BY-NC 4.0
+wiki88M     float    768   87.6M          10,000 public                    680 B   16,384  scripts/data/download_wiki_all.sh  RAPIDS cuVS wiki-all (Wikipedia passage embeddings), https://data.rapids.ai/raft/datasets/wiki_all

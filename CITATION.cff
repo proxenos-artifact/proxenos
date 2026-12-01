@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software or its data, please cite the paper below."
+title: "Proxenos: code and data"
+license: Apache-2.0
+authors:
+  - family-names: Pang
+    given-names: Shangzhi
+  - family-names: Wang
+    given-names: Yongfeng
+  - family-names: Rao
+    given-names: Yizhuo
+  - family-names: Wang
+    given-names: Junyue
+  - family-names: Chen
+    given-names: Zhiguang
+  - family-names: Lu
+    given-names: Yutong
+preferred-citation:
+  type: article
+  title: "Proxenos: Cache-Line-Aware Refinement for Quantized Vector Search on Multi-Socket CXL Servers"
+  authors:
+    - family-names: Pang
+      given-names: Shangzhi
+    - family-names: Wang
+      given-names: Yongfeng
+    - family-names: Rao
+      given-names: Yizhuo
+    - family-names: Wang
+      given-names: Junyue
+    - family-names: Chen
+      given-names: Zhiguang
+    - family-names: Lu
+      given-names: Yutong
+  journal: "Proceedings of the VLDB Endowment"
+  year: 2027

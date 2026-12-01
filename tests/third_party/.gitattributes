@@ -1,0 +1,2 @@
+# Vendored files stay byte-identical to their releases: no whitespace checks.
+* -whitespace

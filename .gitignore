@@ -1,0 +1,26 @@
+# Build outputs
+/build*/
+bin/
+*.o
+
+# Tool and editor state
+.cache/
+.codegraph/
+.vscode/
+compile_commands.json
+
+# Dataset files and links: data/ tracks only its list
+/data/*
+!/data/datasets.txt
+
+# Experiment runs (RESULT_ROOT); results/ tracks the paper's data
+/runs/
+
+# The machine file (scripts/machine.example.sh, copied to local/) stays untracked
+local/
+.env
+__pycache__/
+
+# Figures: only the PDFs are tracked; scripts/figures/make_all.sh also writes the SVGs and tables
+/figures/*
+!/figures/*.pdf
